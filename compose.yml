@@ -1,0 +1,7 @@
+services:
+  dinc:
+    build:
+      context: .
+    container_name: dinc
+    image: ghcr.io/hyper-w/dinc:alpine
+    privileged: true
